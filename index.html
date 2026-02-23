@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <script src="index.js"></script>
+</head>
+
+<body>
+    <main>
+        <h1>Tip Calculator</h1>
+        <form id="form">
+            <div>
+                <label for="amnt">Amount</label>
+                <input type="number" name="amnt" id="amnt" required>
+            </div>
+            <div>
+                <p>kitna percent?</p>
+                <div>
+                    <label for="tipp-10">10 %</label>
+                    <input type="radio" name="tipp" id="tipp-10" value="10" required>
+                </div>
+                <div>
+                    <label for="tipp-15">15 %</label>
+                    <input type="radio" name="tipp" id="tipp-15" value="15">
+                </div>
+                <div>
+                    <label for="tipp-20">20 %</label>
+                    <input type="radio" name="tipp" id="tipp-20" value="20">
+                </div>
+            </div>
+        </form>
+        </div>
+        <button onclick="calculate()">Calculate Now</button>
+        <p id="ans"></p>
+    </main>
+</body>
+
+</html>
